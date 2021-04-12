@@ -1,6 +1,6 @@
 ### 请仔细阅读以下页面
 
-- [globalData](https://github.com/KaltsitsPie/For-Her/wiki/globalData)
+- [需要写进globalData的内容现在这里登记](https://github.com/KaltsitsPie/For-Her/wiki/globalData)
 
 - [数据库](https://github.com/KaltsitsPie/For-Her/wiki/数据库相关)
 

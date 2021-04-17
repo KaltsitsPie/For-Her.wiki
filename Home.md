@@ -4,7 +4,7 @@
 
 - [数据库](https://github.com/KaltsitsPie/For-Her/wiki/数据库相关)
 
-- [注意事项和调用实例](https://github.com/KaltsitsPie/For-Her/wiki/后端接口)
+- [注意事项&前端如何调用云函数](https://github.com/KaltsitsPie/For-Her/wiki/注意事项与调用示例)
 
 - [登录&查看或修改用户信息](https://github.com/KaltsitsPie/For-Her/wiki/登录及用户信息相关接口)
 

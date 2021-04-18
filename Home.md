@@ -12,9 +12,9 @@
 
 - [修理工的订单相关接口，已完工](https://github.com/KaltsitsPie/For-Her/wiki/订单相关-修理工)
 
-- 评价相关接口正在施工
+- [评价相关接口](https://github.com/KaltsitsPie/For-Her/wiki/评价相关)
 
-- 申诉相关接口正在施工
+- [申诉相关接口](https://github.com/KaltsitsPie/For-Her/wiki/申诉相关)
 
 ### 注意事项
 
